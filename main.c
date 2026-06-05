@@ -8,7 +8,7 @@ struct Student {
     float marks;
 };
 
-// Function to add student
+
 void addStudent() {
     FILE *fp;
     struct Student s;
@@ -35,7 +35,7 @@ void addStudent() {
     printf("\nStudent Record Added Successfully!\n");
 }
 
-// Function to view students
+
 void viewStudents() {
     FILE *fp;
     struct Student s;
@@ -57,7 +57,7 @@ void viewStudents() {
     fclose(fp);
 }
 
-// Function to search student
+
 void searchStudent() {
     FILE *fp;
     struct Student s;
@@ -89,7 +89,7 @@ void searchStudent() {
     fclose(fp);
 }
 
-// Function to delete student
+
 void deleteStudent() {
     FILE *fp, *temp;
     struct Student s;
